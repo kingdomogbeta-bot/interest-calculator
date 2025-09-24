@@ -12,11 +12,22 @@
 
     <script>
         var principal = 2000;
-        var rate = 0.07
+        var rate = 0.08
         var time = 3
 
         var Interest = principal * rate * time;
         var totalAmount = principal + Interest;
+        var linebreak = "<br/>"
+
+        document.write("principal:2000")
+        document.write(linebreak)
+        document.write(linebreak)
+        document.write("rate:0.08%")
+        document.write(linebreak)
+        document.write(linebreak)
+        document.write("time:3 years")
+        document.write(linebreak)
+        document.write(linebreak)
 
         document.write("After" + time + "years at an interest rate of" + (rate*100 ) + " %, the total amount will be N" + totalAmount);
     </script>
